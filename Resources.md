@@ -1,0 +1,3 @@
+- [Robotics Rules](https://www.roboticsrules.net/fll-c)
+- [Robotics Rules Videos](https://www.youtube.com/@RoboticsRules-DL)
+- [FLL Bioglow Multimedia Resources](https://assets.education.lego.com/v3/assets/blt293eea581807678a/bltd665c23c72b6e9c3/6a6afa650dd9bd6216c221f6/Challenge_Multimedia_Resources_BIOGLOW.pdf?locale=en-us)
